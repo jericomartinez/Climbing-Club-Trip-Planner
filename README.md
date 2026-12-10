@@ -2,7 +2,7 @@
 
 An end-to-end relational database and workflow automation system built with **Airtable**, **Zapier**, and **Zite** to streamline multi-day outdoor climbing trip registrations, gear-based waitlist prioritization, safety tracking, and drag-and-drop carpool coordination.
 
-> 🔗 **[Live Read-Only Airtable Base](https://airtable.com/appk8xJbhUzbOX8Dd/shrY7zjhYGnmkzHh1/tbl1mGy6MFb2h0Zw7/viwfqeYFiDOKepJM0?blocks=hide)** | **[Live Read-Only Airtable Interface](https://airtable.com/appk8xJbhUzbOX8Dd/shr6jFfcksGoFx1cv)** 📝 **[Zite Intake Form](https://vw4ycpcjjf.zite.so)**
+> 🔗 **[Live Read-Only Airtable Base](https://airtable.com/appXact9t9bkalGhs/shrKnzn9Epzi3zk0N)** | **[Live Read-Only Airtable Interface](https://airtable.com/appXact9t9bkalGhs/shrWyyj005n2eR0xx)** 📝 **[Airtable Intake Form](https://airtable.com/appXact9t9bkalGhs/pagUoOCii6OPMWPZd/form)**
 
 ---
 
