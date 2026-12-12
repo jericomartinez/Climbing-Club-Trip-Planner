@@ -2,7 +2,7 @@
 
 An end-to-end relational database and workflow automation system built with **Airtable**, **Zapier**, and **Zite** to streamline multi-day outdoor climbing trip registrations, gear-based waitlist prioritization, safety tracking, and drag-and-drop carpool coordination.
 
-> 🔗 **[Live Read-Only Airtable Base](https://airtable.com/appXact9t9bkalGhs/shrKnzn9Epzi3zk0N)** | **[Live Read-Only Airtable Dashboard](https://airtable.com/appXact9t9bkalGhs/shrWyyj005n2eR0xx)** **[Live Read-Only Airtable Gear List Interface](https://airtable.com/appXact9t9bkalGhs/shrhdSKPV32VoJ5iD)** **[Live Read-Only Airtable Contact List](https://airtable.com/appXact9t9bkalGhs/shrfHxp4u4Py1kWyH)** 📝 **[Airtable Intake Form](https://airtable.com/appXact9t9bkalGhs/pagUoOCii6OPMWPZd/form)**
+> 🔗 **[Live Read-Only Airtable Base](https://airtable.com/appXact9t9bkalGhs/shrKnzn9Epzi3zk0N)** | **[Live Read-Only Dashboard](https://airtable.com/appXact9t9bkalGhs/shrWyyj005n2eR0xx)** **[Live Read-Only Gear List Interface](https://airtable.com/appXact9t9bkalGhs/shrhdSKPV32VoJ5iD)** **[Live Read-Only Contact List](https://airtable.com/appXact9t9bkalGhs/shrfHxp4u4Py1kWyH)** **[Interactive Carpool Map](https://airtable.com/appXact9t9bkalGhs/shrasaNCSBVyN5mQY)** 📝 **[Airtable Intake Form](https://airtable.com/appXact9t9bkalGhs/pagUoOCii6OPMWPZd/form)**
 
 ---
 
